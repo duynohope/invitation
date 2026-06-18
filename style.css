@@ -16,7 +16,7 @@ background:linear-gradient(
 #06253f,
 #0b3150
 );
-font-family:"Segoe UI",sans-serif;
+font-family:'Montserrat',sans-serif;
 }
 
 .envelope-container{
@@ -29,6 +29,8 @@ height:330px;
 position:relative;
 cursor:pointer;
 transition:1s;
+box-shadow:
+0 20px 40px rgba(0,0,0,.25);
 }
 
 .envelope::before{
@@ -36,7 +38,7 @@ content:'';
 position:absolute;
 width:100%;
 height:100%;
-background:#d9c39a;
+background:#f3e7c8;
 border-radius:10px;
 z-index:1;
 }
@@ -45,7 +47,7 @@ z-index:1;
 position:absolute;
 width:100%;
 height:100%;
-background:#cbb185;
+background:#e7d4ab;
 
 clip-path:polygon(
 0 0,
@@ -76,6 +78,7 @@ align-items:center;
 text-align:center;
 padding:20px;
 transition:1.2s;
+border:2px solid rgba(212,175,55,.25);
 z-index:6;
 }
 
@@ -89,9 +92,11 @@ margin:8px 0;
 }
 
 .invite-text h1{
-margin:15px 0;
-color:#0d3558;
-font-size:2rem;
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#d4af37;
 }
 
 #card-container{
@@ -125,4 +130,17 @@ border-radius:20px;
 box-shadow:
 0 0 30px rgba(255,215,0,.4),
 0 0 80px rgba(255,215,0,.25);
+}
+
+@media (max-width: 768px){
+    .envelope{
+        width:280px;
+        height:185px;
+    }
+    .invite-text h1{
+        font-size:1.4rem;
+    }
+    .invite-text p{
+        font-size:0.9rem;
+    }
 }
